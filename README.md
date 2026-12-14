@@ -10,6 +10,7 @@ Skills y plugins para Claude Code. Cada uno vive en `plugins/<nombre>/` y se ins
 | [visor-pdf](plugins/visor-pdf/) | Panel para ver PDFs dentro de la app: `/verpdf <ruta>`, y se abre solo cuando Claude te manda un PDF. Necesita Python con PyMuPDF (`python -m pip install pymupdf`) |
 | [ux-motion-laws](plugins/ux-motion-laws/) | Decide si algo se anima y cómo: orden de prioridad entre reglas, tokens de duración, curvas y springs, los 12 principios de animación y las leyes de UX, para web (CSS, Tailwind, Motion) y React Native |
 | [clover-snpd](plugins/clover-snpd/) | Integración de un backend NestJS con terminales Clover Flex o Mini por SNPD en la red local (SDK `remote-pay-cloud`): conexión `ws://`, pairing, venta, devolución, anulación, recuperación de pagos pendientes y varias terminales |
+| [modern-ui-craft](plugins/modern-ui-craft/) | Diseño de UI sin slop: brief antes del código, orden por urgencia y riesgo, acabado visual, señales de interfaz genérica y fichas para elegir librerías de animación, canvas, 3D y video |
 
 ## Instalación
 

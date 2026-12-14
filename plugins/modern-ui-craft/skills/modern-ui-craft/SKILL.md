@@ -1,0 +1,73 @@
+---
+name: modern-ui-craft
+description: Use when building, redesigning or reviewing any web UI, screen, dashboard, landing page or animation; when a result looks generic, AI-generated or "slop"; or when choosing an animation, canvas, 3D or programmatic video library (Motion, anime.js, Konva, Two.js, Lottie, Lume, Remotion, Manim, Motion Canvas, GIF export).
+---
+
+# Modern UI craft
+
+La calidad sale de decisiones sobre el usuario y su tarea, no de efectos. Cada elemento, animación y dependencia tiene que responder "¿qué acción o comprensión mejora?". Si no hay respuesta, se saca.
+
+## 1. Brief antes del código (5 líneas, escritas en la respuesta)
+
+1. **Quién y dónde:** persona, dispositivo, distancia de lectura, luz, manos libres u ocupadas.
+2. **Tarea principal:** una sola, en un verbo.
+3. **Orden de urgencia:** qué se ve primero y por qué.
+4. **Riesgo:** qué dato, si se lee mal, causa daño (alergia, monto, borrado).
+5. **Marca:** la skill de branding de la empresa si existe (manda sobre todo lo de acá); si no, el sistema de diseño del repo.
+
+## 2. Construir en este orden
+
+1. **Contenido y orden:** la lista se ordena con una función de urgencia explícita (`sort` por: vencidos, luego tiempo de espera, luego el resto), que se reaplica al cambiar un estado. El primero de la pantalla es el que hay que atender ahora. El identificador que la persona usa para actuar (mesa, cliente, código) es el texto más grande del ítem.
+2. **Jerarquía con tipografía y espacio** antes que con color o cajas. Se tiene que entender en escala de grises.
+3. **Color con significado:** neutros, un acento para la acción y estados semánticos (siempre con texto o ícono). Tema claro u oscuro según el ambiente del brief.
+4. **El riesgo con tratamiento propio:** bloque, ícono y palabra ("ALERGIA"), distinto de una nota cualquiera.
+5. **Todos los estados:** vacío, cargando, error, sin conexión, deshabilitado, éxito, y deshacer para acciones de un toque.
+6. **Movimiento solo para explicar un cambio** (entra, sale, se mueve, confirma): 150–250 ms, ease-out, `transform`/`opacity`, respetando `prefers-reduced-motion`.
+7. **Verificar mirando:** captura en el viewport del brief y en 360 px, recorrido con teclado, consola sin errores. Sin captura, no se informa como terminada.
+
+## 2b. Acabado: que además impacte
+
+Correcto pero sin carácter también es un resultado fallido. Una vez resueltos orden y riesgo, la pantalla lleva estas cinco cosas:
+
+1. **Dirección visual en una frase**, tomada del mundo del usuario (comandera térmica, pizarra de bodegón, tablero de aeropuerto) y sostenida en toda la pantalla.
+2. **Un elemento firma** ligado a la tarea, que no tendría otro producto (ej.: el tiempo de espera como reloj grande que cambia de peso y color al acercarse al límite).
+3. **Tipografía con carácter:** una familia elegida para la dirección (con fallback local), cifras tabulares y una escala con contraste fuerte, de 3x o más entre el dato principal y el texto.
+4. **Color de marca con superficie:** además del acento de acción, al menos una zona grande de color decidido (encabezado, columna activa o estado urgente).
+5. **Coreografía de los cambios:** al avanzar un estado, el ítem viaja a su nuevo lugar (View Transitions o FLIP), la cifra se actualiza en el sitio y la acción confirma al tacto. La entrada inicial se anima una sola vez, escalonada.
+
+## 3. Señales de slop y su reemplazo
+
+| Señal | En su lugar |
+|---|---|
+| Fila de tarjetas KPI iguales arriba de todo, aunque pidan KPIs | Una línea de texto en el encabezado: `5 activos · 2 en cocina · $200.100` |
+| Degradados, glow, círculos o blobs decorativos | Superficie plana, contraste y espacio |
+| Oscuro con acento vibrante por defecto | El tema que pide el ambiente de uso |
+| Badge, franja de color, stepper o barra de pasos y botón repitiendo el estado | El estado una sola vez (encabezado de grupo o etiqueta); el botón nombra la acción siguiente |
+| Barras de progreso sin medida real | El dato real (minutos transcurridos / límite) |
+| Animación en loop (pulso "en vivo") | Quieto; animar solo lo que pide atención |
+| Mayúsculas espaciadas, itálica chica, gris sobre gris | Texto legible, contraste AA |
+| Botón "Cerrado" deshabilitado, ítems repetidos sin agrupar | Quitar lo que no se puede usar, sumar cantidades |
+
+## 4. Slop de código
+
+- CSS antes que librería: transiciones, `@starting-style`, View Transitions. Librería solo si falta algo concreto (física, gestos, layout compartido, secuencias).
+- `transition` con propiedades nombradas, nunca `all`.
+- Datos al DOM con `textContent` o el escape del framework, no `innerHTML`.
+- Elementos nativos (`button`, `dialog`, `details`) y `:focus-visible`.
+- APIs verificadas contra la versión instalada en el proyecto, no de memoria.
+
+## 5. Qué referencia leer
+
+| Necesidad | Archivo |
+|---|---|
+| Animación DOM/React: Motion, anime.js, Shifty, TweenJS, ola | [animacion-dom.md](references/animacion-dom.md) |
+| Canvas, SVG, 3D, Lottie, GIF: Konva, Two.js, Lume, lottie-web, gifenc | [canvas-vector-3d.md](references/canvas-vector-3d.md) |
+| Video: Remotion, Manim, Motion Canvas | [video-programatico.md](references/video-programatico.md) |
+| UI de chat y agentes de IA | [affectui.md](references/affectui.md) |
+
+## 6. Skills que complementan
+
+- `impeccable:impeccable`: auditar y pulir una interfaz existente.
+- `taste-skill:design-taste-frontend` o `frontend-design:frontend-design`: dirección visual en landings y marketing.
+- `ux-motion-laws:ux-motion-laws` (de este mismo marketplace): tiempos y leyes de UX en detalle.
+- `dataviz`: cualquier gráfico o dashboard.

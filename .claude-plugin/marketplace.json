@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills y plugins para trabajar con Claude Code de forma consciente: planificar, dejar registro y ver en vivo qué se está haciendo.",
-    "version": "0.6.0"
+    "version": "0.7.0"
   },
   "plugins": [
     {
@@ -50,6 +50,13 @@
       "description": "Integración NestJS con terminales Clover por SNPD en la red local (remote-pay-cloud): conexión ws://, pairing, venta, devolución, anulación, recuperación y varias terminales.",
       "version": "0.1.0",
       "category": "development"
+    },
+    {
+      "name": "modern-ui-craft",
+      "source": "./plugins/modern-ui-craft",
+      "description": "Diseño de UI sin slop: brief antes del código, orden por urgencia y riesgo, acabado visual y fichas para elegir librerías de animación, canvas, 3D y video.",
+      "version": "0.1.0",
+      "category": "design"
     }
   ]
 }
