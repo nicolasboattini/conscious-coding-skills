@@ -17,13 +17,13 @@ La calidad sale de decisiones sobre el usuario y su tarea, no de efectos. Cada e
 
 ## 2. Construir en este orden
 
-1. **Contenido y orden:** la lista se ordena con una función de urgencia explícita (`sort` por: vencidos, luego tiempo de espera, luego el resto), que se reaplica al cambiar un estado. El primero de la pantalla es el que hay que atender ahora. El identificador que la persona usa para actuar (mesa, cliente, código) es el texto más grande del ítem.
-2. **Jerarquía con tipografía y espacio** antes que con color o cajas. Se tiene que entender en escala de grises.
+1. **Contenido y orden:** la lista se ordena con una función de urgencia explícita (`sort` por: riesgo, luego vencidos, luego tiempo de espera, luego el resto), que se reaplica al cambiar un estado. El primero de la pantalla es el que hay que atender ahora. El identificador que la persona usa para actuar (mesa, cliente, código) es el texto más grande del ítem.
+2. **Jerarquía con tipografía y espacio** antes que con color o cajas. Se tiene que entender en escala de grises. Radios por tamaño, escala de espaciado, alineación y sombras: [geometria-y-detalle.md](references/geometria-y-detalle.md).
 3. **Color con significado:** neutros, un acento para la acción y estados semánticos (siempre con texto o ícono). Tema claro u oscuro según el ambiente del brief.
-4. **El riesgo con tratamiento propio:** bloque, ícono y palabra ("ALERGIA"), distinto de una nota cualquiera.
+4. **El riesgo sube al primer lugar y se ve primero:** el ítem con riesgo encabeza la lista; el aviso va justo debajo de la cabecera, antes de los platos y las notas, como bloque pleno con ícono y palabra ("ALERGIA") en el color de advertencia del proyecto (amarillo con texto negro si no hay otro). Una nota cualquiera nunca lo supera en peso visual.
 5. **Todos los estados:** vacío, cargando, error, sin conexión, deshabilitado, éxito, y deshacer para acciones de un toque.
 6. **Movimiento solo para explicar un cambio** (entra, sale, se mueve, confirma): 150–250 ms, ease-out, `transform`/`opacity`, respetando `prefers-reduced-motion`.
-7. **Verificar mirando:** captura en el viewport del brief y en 360 px, recorrido con teclado, consola sin errores. Sin captura, no se informa como terminada.
+7. **Verificar mirando, en un navegador real:** una captura por separado en escritorio (1440 px), tableta (768 px) y celular (390 px), tomadas con la receta de [geometria-y-detalle.md](references/geometria-y-detalle.md#cómo-capturar), más recorrido con teclado y consola sin errores. Cada captura se revisa con los nueve puntos de [geometria-y-detalle.md](references/geometria-y-detalle.md#revisión-punto-por-punto-antes-de-decir-listo). Lo que falla se corrige y se vuelve a capturar. Haber leído el código no cuenta como verificación: sin capturas revisadas, no se informa como terminada.
 
 ## 2b. Acabado: que además impacte
 
@@ -40,7 +40,9 @@ Correcto pero sin carácter también es un resultado fallido. Una vez resueltos 
 | Señal | En su lugar |
 |---|---|
 | Fila de tarjetas KPI iguales arriba de todo, aunque pidan KPIs | Una línea de texto en el encabezado: `5 activos · 2 en cocina · $200.100` |
-| Degradados, glow, círculos o blobs decorativos | Superficie plana, contraste y espacio |
+| Degradados (sobre todo azul–violeta), glow, círculos o blobs decorativos | Superficie plana, contraste y espacio |
+| Todo en cápsula, ícono con fondo de color en cada ítem, tarjeta dentro de tarjeta, sombra pesada | Radio por tamaño, ícono sin fondo, separar con espacio o línea fina, sombra suave de dos capas |
+| Landing de plantilla (hero, tres tarjetas, banda de CTA), datos inventados o "Lorem ipsum" | Estructura según el uso del producto y datos verosímiles del dominio |
 | Oscuro con acento vibrante por defecto | El tema que pide el ambiente de uso |
 | Badge, franja de color, stepper o barra de pasos y botón repitiendo el estado | El estado una sola vez (encabezado de grupo o etiqueta); el botón nombra la acción siguiente |
 | Barras de progreso sin medida real | El dato real (minutos transcurridos / límite) |
@@ -60,6 +62,7 @@ Correcto pero sin carácter también es un resultado fallido. Una vez resueltos 
 
 | Necesidad | Archivo |
 |---|---|
+| Esquinas, espaciado, alineación, decoración, contenido real y revisión final | [geometria-y-detalle.md](references/geometria-y-detalle.md) |
 | Animación DOM/React: Motion, anime.js, Shifty, TweenJS, ola | [animacion-dom.md](references/animacion-dom.md) |
 | Canvas, SVG, 3D, Lottie, GIF: Konva, Two.js, Lume, lottie-web, gifenc | [canvas-vector-3d.md](references/canvas-vector-3d.md) |
 | Video: Remotion, Manim, Motion Canvas | [video-programatico.md](references/video-programatico.md) |
