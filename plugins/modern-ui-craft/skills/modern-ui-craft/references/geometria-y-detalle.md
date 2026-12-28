@@ -17,7 +17,7 @@ Valores de partida. Si el proyecto o la marca ya definen tokens (radios, espacia
 
 ## Alineación
 
-- **Una grilla:** títulos, cuerpo, íconos y botones comparten bordes. En una fila de tarjetas, cabeceras, divisores y botones quedan a la misma altura aunque el contenido varíe (alto mínimo en la cabecera, acciones al pie).
+- **Una grilla:** títulos, cuerpo, íconos y botones comparten bordes. Las tarjetas de una fila tienen el mismo alto (`display: grid` con `align-items: stretch`), sin columnas escalonadas ni huecos debajo de las más cortas. Cabeceras, divisores y botones quedan a la misma altura aunque el contenido varíe (alto mínimo en la cabecera, acciones al pie con `margin-top: auto`).
 - **Íconos:** una familia, un grosor de trazo y un tamaño por contexto (16 px junto a texto de 14, 20 px junto a 16–18, 24 px solo en navegación), centrados con la línea de texto.
 - **Niveles de menú:** cada nivel con sangría de 12–16 px y menor peso o tamaño; el color solo no los distingue.
 - **Tarjetas según el peso de su contenido:** lo importante ocupa más columnas o filas. Una grilla de tarjetas idénticas para contenidos de distinto peso aplana la jerarquía.
@@ -45,6 +45,14 @@ Valores de partida. Si el proyecto o la marca ya definen tokens (radios, espacia
 
 - La estructura de la página sale del uso del producto: una consola de trabajo, un menú para el cliente y una landing no comparten esqueleto.
 - Evitar la plantilla de landing (hero, tres tarjetas, banda de CTA). Si hay una landing, el orden de secciones sale del recorrido de la persona hasta su decisión.
+
+## Cómo capturar
+
+1. Servir la carpeta de la pantalla en local: `python -m http.server 8765 --bind 127.0.0.1` (en segundo plano; se apaga al terminar).
+2. Con el navegador automatizado (Playwright), por cada tamaño: redimensionar, abrir `http://127.0.0.1:8765/<archivo>.html` y capturar. Tamaños: 1440×900, 768×1024, 390×844.
+3. En el celular, comprobar que no hay desborde horizontal: `document.documentElement.scrollWidth <= innerWidth`.
+4. No usar `msedge --headless --window-size` por debajo de unos 500 px de ancho: recorta la página y da falsos desbordes.
+5. Si la captura se toma en pleno movimiento de entrada, repetirla con `prefers-reduced-motion` activado.
 
 ## Revisión punto por punto (antes de decir "listo")
 
