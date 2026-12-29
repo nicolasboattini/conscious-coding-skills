@@ -43,6 +43,7 @@ Correcto pero sin carácter también es un resultado fallido. Una vez resueltos 
 | Degradados (sobre todo azul–violeta), glow, círculos o blobs decorativos | Superficie plana, contraste y espacio |
 | Todo en cápsula, ícono con fondo de color en cada ítem, tarjeta dentro de tarjeta, sombra pesada | Radio por tamaño, ícono sin fondo, separar con espacio o línea fina, sombra suave de dos capas |
 | Landing de plantilla (hero, tres tarjetas, banda de CTA), datos inventados o "Lorem ipsum" | Estructura según el uso del producto y datos verosímiles del dominio |
+| Fondos aurora, rayos, partículas, cursores con brillo, texto con efecto, vidrio líquido de adorno (típico de los catálogos de componentes) | Nada de eso; si el producto lo pide, una sola pieza, con movimiento reducido respetado y contraste comprobado |
 | Oscuro con acento vibrante por defecto | El tema que pide el ambiente de uso |
 | Badge, franja de color, stepper o barra de pasos y botón repitiendo el estado | El estado una sola vez (encabezado de grupo o etiqueta); el botón nombra la acción siguiente |
 | Barras de progreso sin medida real | El dato real (minutos transcurridos / límite) |
@@ -57,6 +58,8 @@ Correcto pero sin carácter también es un resultado fallido. Una vez resueltos 
 - Datos al DOM con `textContent` o el escape del framework, no `innerHTML`.
 - Elementos nativos (`button`, `dialog`, `details`) y `:focus-visible`.
 - APIs verificadas contra la versión instalada en el proyecto, no de memoria.
+- Componentes que se instalan desde un registry o CLI (shadcn, Animate UI, Magic UI, React Bits) bajan código remoto al proyecto: leer el JSON antes, probar con `--dry-run`, fijar la versión del CLI y revisar el `git diff`. Antes de copiar o redistribuir, mirar la licencia: varias llevan Commons Clause y no permiten empaquetarlas en una skill o plantilla.
+- Cifras que cambian en pantalla (importes, tiempos): NumberFlow, no un contador de catálogo, que no formatea en es-AR.
 
 ## 5. Qué referencia leer
 
@@ -67,6 +70,10 @@ Correcto pero sin carácter también es un resultado fallido. Una vez resueltos 
 | Canvas, SVG, 3D, Lottie, GIF: Konva, Two.js, Lume, lottie-web, gifenc | [canvas-vector-3d.md](references/canvas-vector-3d.md) |
 | Video: Remotion, Manim, Motion Canvas | [video-programatico.md](references/video-programatico.md) |
 | UI de chat y agentes de IA | [affectui.md](references/affectui.md) |
+| Cifras que cambian, curvas de easing, vidrio líquido: NumberFlow, bezier-easing, liquid-glass-react | [efectos-numeros-easing.md](references/efectos-numeros-easing.md) |
+| Reordenar o mover ítems arrastrando (colas, tableros): dnd-kit | [arrastrar-y-soltar.md](references/arrastrar-y-soltar.md) |
+| Primitivas animadas para React (tabs, acordeón, switch, sidebar): Animate UI | [animate-ui.md](references/animate-ui.md) |
+| Catálogos de efectos para landing: Magic UI, React Bits | [efectos-react-magicui-reactbits.md](references/efectos-react-magicui-reactbits.md) |
 
 ## 6. Skills que complementan
 

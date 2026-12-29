@@ -6,7 +6,7 @@ Skill para que las interfaces no salgan genéricas. Se activa al construir o rev
 - **Orden de construcción:** urgencia, jerarquía, color con significado, riesgo, estados, movimiento y verificación con captura.
 - **Acabado:** dirección visual, elemento firma, tipografía, color de marca y coreografía de los cambios.
 - **Señales de slop** de UI y de código, con su reemplazo.
-- **Fichas de librerías:** Motion, anime.js, Shifty, TweenJS, ola, Konva, Two.js, Lume, lottie-web, gifenc, Remotion, Manim, Motion Canvas y AffectUI.
+- **Fichas de librerías:** Motion, anime.js, Shifty, TweenJS, ola, Konva, Two.js, Lume, lottie-web, gifenc, Remotion, Manim, Motion Canvas, AffectUI, NumberFlow, bezier-easing, liquid-glass-react, dnd-kit, Animate UI, Magic UI y React Bits, con licencias, soporte de navegadores, accesibilidad y qué instalar y qué no.
 
 ```text
 /plugin install modern-ui-craft@conscious-coding-skills
