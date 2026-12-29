@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills y plugins para trabajar con Claude Code de forma consciente: planificar, dejar registro y ver en vivo qué se está haciendo.",
-    "version": "0.8.0"
+    "version": "0.9.0"
   },
   "plugins": [
     {
@@ -55,7 +55,7 @@
       "name": "modern-ui-craft",
       "source": "./plugins/modern-ui-craft",
       "description": "Diseño de UI sin slop: brief antes del código, orden por urgencia y riesgo, acabado visual, geometría y detalle, verificación en tres tamaños de pantalla y fichas para elegir librerías de animación, canvas, 3D y video.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "category": "design"
     }
   ]
