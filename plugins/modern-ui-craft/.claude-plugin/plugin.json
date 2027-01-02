@@ -1,7 +1,7 @@
 {
   "name": "modern-ui-craft",
-  "version": "0.3.0",
-  "description": "Diseño de UI sin slop: brief antes del código, orden por urgencia y riesgo, acabado visual, señales de interfaz genérica y fichas para elegir librerías de animación, canvas, 3D y video.",
+  "version": "0.4.0",
+  "description": "Diseño de UI sin slop: brief antes del código, orden por urgencia y riesgo, acabado visual, texto y comportamiento de interfaz, señales de interfaz generada y fichas para elegir librerías de animación, canvas, 3D y video.",
   "author": {
     "name": "Nicolás Boattini"
   },
